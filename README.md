@@ -1,50 +1,49 @@
-# sprint7-final-project
-# Análisis ConnectaTel
+# ConnectaTel Usage Analysis
 
-Proyecto académico del bootcamp de Análisis de Datos de TripleTen. Usé datasets que da el curso, así que es un trabajo de práctica y no experiencia en una empresa real.
+Academic project from the TripleTen Data Analytics bootcamp. I used datasets provided by the course, so this is practice work and not experience at a real company.
 
-## Objetivo del proyecto
+## Project Goal
 
-ConnectaTel es una empresa de telecomunicaciones con operaciones en México y Colombia. El objetivo es entender cómo los clientes usan las llamadas y los mensajes, detectar valores atípicos y crear grupos de clientes para sugerir mejoras en los planes.
+ConnectaTel is a telecom company with operations in Mexico and Colombia. The goal of this project is to understand how customers use calls and text messages, detect unusual values (outliers) and create customer groups to suggest improvements to the plans.
 
-## Datasets utilizados
+## Datasets
 
-- `plans.csv`: los planes (precio, minutos, mensajes y GB incluidos).
-- `users_latam.csv`: los clientes (edad, ciudad, fecha de registro, plan y fecha de baja).
-- `usage.csv`: el uso real (llamadas con su duración y mensajes con su longitud).
+- `plans.csv`: the plans (price, included minutes, messages and GB).
+- `users_latam.csv`: the customers (age, city, registration date, plan and churn date).
+- `usage.csv`: the real usage (calls with their duration and messages with their length).
 
-## Etapas del análisis
+## Analysis Steps
 
-1. Cargar y explorar los tres datasets.
-2. Identificar problemas de calidad: valores nulos, valores inválidos (-999 en edad, "?" en ciudad) y fechas imposibles (año 2026).
-3. Limpiar los datos: reemplazar los valores inválidos y corregir las fechas.
-4. Calcular estadísticas de uso por usuario (mensajes, llamadas y minutos) y unirlas con los datos de clientes.
-5. Hacer histogramas y boxplots para ver las distribuciones y los outliers.
-6. Crear segmentos de clientes por nivel de uso y por edad.
-7. Escribir las conclusiones y recomendaciones.
+1. Load and explore the three datasets.
+2. Find data quality problems: missing values, invalid values (-999 in age, "?" in city) and impossible dates (year 2026).
+3. Clean the data: replace the invalid values and fix the dates.
+4. Calculate usage statistics per user (messages, calls and minutes) and merge them with the customer data.
+5. Make histograms and boxplots to see the distributions and the outliers.
+6. Create customer segments by usage level and by age.
+7. Write the conclusions and recommendations.
 
-## Herramientas
+## Tools
 
-Python, pandas, seaborn, matplotlib y Jupyter Notebook.
+Python, pandas, seaborn, matplotlib and Jupyter Notebook.
 
-## Cómo ejecutar el notebook
+## How to Run the Notebook
 
-1. Descarga el archivo `.ipynb` de este repositorio.
-2. Entra a [Google Colab](https://colab.research.google.com), ve a **File → Upload notebook** y sube el archivo.
-3. Sube los tres archivos CSV a Colab (panel de archivos de la izquierda).
-4. Ejecuta las celdas en orden, de arriba hacia abajo.
+1. Download the `.ipynb` file from this repository.
+2. Go to [Google Colab](https://colab.research.google.com), choose **File → Upload notebook** and upload the file.
+3. Upload the three CSV files to Colab (files panel on the left).
+4. Run the cells in order, from top to bottom.
 
-## Guía de reproducción
+## Reproduction Guide
 
-- En el notebook los archivos se cargan desde la ruta `/datasets/`. Si los CSV están en otro lugar, cambia esas rutas en las celdas del Paso 1.
-- Las librerías necesarias son `pandas`, `seaborn` y `matplotlib`. Colab ya las trae instaladas. Si lo corres en tu computadora, instálalas con:
+- In the notebook the files are loaded from the `/datasets/` path. If your CSV files are somewhere else, change those paths in the Step 1 cells.
+- The required libraries are `pandas`, `seaborn` and `matplotlib`. Colab already has them installed. If you run it on your own computer, install them with:
 
 ```
 pip install pandas seaborn matplotlib jupyter
 ```
 
-- Ejecuta todas las celdas en orden para obtener los mismos resultados.
+- Run all the cells in order to get the same results.
 
-## Autor
+## Author
 
 Juan Fernando López Mendible - [LinkedIn](https://linkedin.com/in/jlopez-2a3a84243)
